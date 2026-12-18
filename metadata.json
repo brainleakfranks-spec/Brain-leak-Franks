@@ -1,0 +1,6 @@
+{
+  "name": "Nagapattinam Fresh",
+  "description": "Fresh vegetables with Tamil names, local farm pricing, photo uploads, delivery area check, WhatsApp checkout, and order tracking for Nagapattinam (611001).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
